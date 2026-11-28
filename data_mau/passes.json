@@ -1,0 +1,47 @@
+[
+  {
+    "pass_id": "P001",
+    "plate": "30C526240",
+    "owner": "Nguyễn Văn An",
+    "phone": "0965041158",
+    "vehicle_type": "motorbike",
+    "start_date": "2026-11-14",
+    "end_date": "2026-12-14"
+  },
+  {
+    "pass_id": "P002",
+    "plate": "60K483381",
+    "owner": "Trần Thị Bình",
+    "phone": "0976880879",
+    "vehicle_type": "car",
+    "start_date": "2026-10-30",
+    "end_date": "2026-11-29"
+  },
+  {
+    "pass_id": "P003",
+    "plate": "61G995388",
+    "owner": "Lê Hoàng Cường",
+    "phone": "0992631321",
+    "vehicle_type": "motorbike",
+    "start_date": "2026-09-25",
+    "end_date": "2026-10-25"
+  },
+  {
+    "pass_id": "P004",
+    "plate": "52E992282",
+    "owner": "Phạm Minh Đức",
+    "phone": "0954323877",
+    "vehicle_type": "motorbike",
+    "start_date": "2026-11-21",
+    "end_date": "2026-12-21"
+  },
+  {
+    "pass_id": "P005",
+    "plate": "43B490337",
+    "owner": "Võ Thị Hoa",
+    "phone": "0972885463",
+    "vehicle_type": "car",
+    "start_date": "2026-11-09",
+    "end_date": "2026-12-09"
+  }
+]

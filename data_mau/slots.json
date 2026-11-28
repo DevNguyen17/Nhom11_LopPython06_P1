@@ -1,0 +1,254 @@
+[
+  {
+    "slot_id": "A01",
+    "zone": "A",
+    "vehicle_type": "motorbike",
+    "status": "occupied"
+  },
+  {
+    "slot_id": "A02",
+    "zone": "A",
+    "vehicle_type": "motorbike",
+    "status": "occupied"
+  },
+  {
+    "slot_id": "A03",
+    "zone": "A",
+    "vehicle_type": "motorbike",
+    "status": "occupied"
+  },
+  {
+    "slot_id": "A04",
+    "zone": "A",
+    "vehicle_type": "motorbike",
+    "status": "occupied"
+  },
+  {
+    "slot_id": "A05",
+    "zone": "A",
+    "vehicle_type": "motorbike",
+    "status": "occupied"
+  },
+  {
+    "slot_id": "A06",
+    "zone": "A",
+    "vehicle_type": "motorbike",
+    "status": "occupied"
+  },
+  {
+    "slot_id": "A07",
+    "zone": "A",
+    "vehicle_type": "motorbike",
+    "status": "occupied"
+  },
+  {
+    "slot_id": "A08",
+    "zone": "A",
+    "vehicle_type": "motorbike",
+    "status": "occupied"
+  },
+  {
+    "slot_id": "A09",
+    "zone": "A",
+    "vehicle_type": "motorbike",
+    "status": "free"
+  },
+  {
+    "slot_id": "A10",
+    "zone": "A",
+    "vehicle_type": "motorbike",
+    "status": "free"
+  },
+  {
+    "slot_id": "A11",
+    "zone": "A",
+    "vehicle_type": "motorbike",
+    "status": "free"
+  },
+  {
+    "slot_id": "A12",
+    "zone": "A",
+    "vehicle_type": "motorbike",
+    "status": "free"
+  },
+  {
+    "slot_id": "A13",
+    "zone": "A",
+    "vehicle_type": "motorbike",
+    "status": "free"
+  },
+  {
+    "slot_id": "A14",
+    "zone": "A",
+    "vehicle_type": "motorbike",
+    "status": "free"
+  },
+  {
+    "slot_id": "A15",
+    "zone": "A",
+    "vehicle_type": "motorbike",
+    "status": "free"
+  },
+  {
+    "slot_id": "A16",
+    "zone": "A",
+    "vehicle_type": "motorbike",
+    "status": "free"
+  },
+  {
+    "slot_id": "A17",
+    "zone": "A",
+    "vehicle_type": "motorbike",
+    "status": "free"
+  },
+  {
+    "slot_id": "A18",
+    "zone": "A",
+    "vehicle_type": "motorbike",
+    "status": "free"
+  },
+  {
+    "slot_id": "A19",
+    "zone": "A",
+    "vehicle_type": "motorbike",
+    "status": "free"
+  },
+  {
+    "slot_id": "A20",
+    "zone": "A",
+    "vehicle_type": "motorbike",
+    "status": "free"
+  },
+  {
+    "slot_id": "B01",
+    "zone": "B",
+    "vehicle_type": "car",
+    "status": "occupied"
+  },
+  {
+    "slot_id": "B02",
+    "zone": "B",
+    "vehicle_type": "car",
+    "status": "occupied"
+  },
+  {
+    "slot_id": "B03",
+    "zone": "B",
+    "vehicle_type": "car",
+    "status": "occupied"
+  },
+  {
+    "slot_id": "B04",
+    "zone": "B",
+    "vehicle_type": "car",
+    "status": "free"
+  },
+  {
+    "slot_id": "B05",
+    "zone": "B",
+    "vehicle_type": "car",
+    "status": "free"
+  },
+  {
+    "slot_id": "B06",
+    "zone": "B",
+    "vehicle_type": "car",
+    "status": "free"
+  },
+  {
+    "slot_id": "B07",
+    "zone": "B",
+    "vehicle_type": "car",
+    "status": "free"
+  },
+  {
+    "slot_id": "B08",
+    "zone": "B",
+    "vehicle_type": "car",
+    "status": "free"
+  },
+  {
+    "slot_id": "B09",
+    "zone": "B",
+    "vehicle_type": "car",
+    "status": "free"
+  },
+  {
+    "slot_id": "B10",
+    "zone": "B",
+    "vehicle_type": "car",
+    "status": "free"
+  },
+  {
+    "slot_id": "B11",
+    "zone": "B",
+    "vehicle_type": "car",
+    "status": "free"
+  },
+  {
+    "slot_id": "B12",
+    "zone": "B",
+    "vehicle_type": "car",
+    "status": "free"
+  },
+  {
+    "slot_id": "C01",
+    "zone": "C",
+    "vehicle_type": "bicycle",
+    "status": "occupied"
+  },
+  {
+    "slot_id": "C02",
+    "zone": "C",
+    "vehicle_type": "bicycle",
+    "status": "occupied"
+  },
+  {
+    "slot_id": "C03",
+    "zone": "C",
+    "vehicle_type": "bicycle",
+    "status": "free"
+  },
+  {
+    "slot_id": "C04",
+    "zone": "C",
+    "vehicle_type": "bicycle",
+    "status": "free"
+  },
+  {
+    "slot_id": "C05",
+    "zone": "C",
+    "vehicle_type": "bicycle",
+    "status": "free"
+  },
+  {
+    "slot_id": "C06",
+    "zone": "C",
+    "vehicle_type": "bicycle",
+    "status": "free"
+  },
+  {
+    "slot_id": "C07",
+    "zone": "C",
+    "vehicle_type": "bicycle",
+    "status": "free"
+  },
+  {
+    "slot_id": "C08",
+    "zone": "C",
+    "vehicle_type": "bicycle",
+    "status": "free"
+  },
+  {
+    "slot_id": "C09",
+    "zone": "C",
+    "vehicle_type": "bicycle",
+    "status": "free"
+  },
+  {
+    "slot_id": "C10",
+    "zone": "C",
+    "vehicle_type": "bicycle",
+    "status": "free"
+  }
+]

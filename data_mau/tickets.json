@@ -1,0 +1,582 @@
+[
+  {
+    "ticket_id": "T00001",
+    "plate": "52L421542",
+    "vehicle_type": "motorbike",
+    "slot_id": "A04",
+    "time_in": "2026-11-17 14:55:31",
+    "time_out": "2026-11-17 21:49:31",
+    "fee": 20000,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00002",
+    "plate": "30B277741",
+    "vehicle_type": "motorbike",
+    "slot_id": "A03",
+    "time_in": "2026-11-17 16:11:31",
+    "time_out": "2026-11-18 00:34:31",
+    "fee": 20000,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00003",
+    "plate": "43E577522",
+    "vehicle_type": "motorbike",
+    "slot_id": "A08",
+    "time_in": "2026-11-17 18:04:31",
+    "time_out": "2026-11-17 21:20:31",
+    "fee": 12000,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00004",
+    "plate": "51C654049",
+    "vehicle_type": "motorbike",
+    "slot_id": "A13",
+    "time_in": "2026-11-17 18:14:31",
+    "time_out": "2026-11-17 20:55:31",
+    "fee": 9000,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00005",
+    "plate": "43D721988",
+    "vehicle_type": "motorbike",
+    "slot_id": "A09",
+    "time_in": "2026-11-17 20:30:31",
+    "time_out": "2026-11-17 21:23:31",
+    "fee": 3000,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00006",
+    "plate": "61F442661",
+    "vehicle_type": "motorbike",
+    "slot_id": "A13",
+    "time_in": "2026-11-17 21:21:31",
+    "time_out": "2026-11-18 00:03:31",
+    "fee": 9000,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00007",
+    "plate": "60A255537",
+    "vehicle_type": "motorbike",
+    "slot_id": "A08",
+    "time_in": "2026-11-17 23:16:31",
+    "time_out": "2026-11-18 01:44:31",
+    "fee": 9000,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00008",
+    "plate": "61L780437",
+    "vehicle_type": "motorbike",
+    "slot_id": "A17",
+    "time_in": "2026-11-17 23:59:31",
+    "time_out": "2026-11-18 00:38:31",
+    "fee": 3000,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00009",
+    "plate": "29M128073",
+    "vehicle_type": "motorbike",
+    "slot_id": "A17",
+    "time_in": "2026-11-18 00:34:31",
+    "time_out": "2026-11-18 00:56:31",
+    "fee": 3000,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00010",
+    "plate": "52B437255",
+    "vehicle_type": "car",
+    "slot_id": "B06",
+    "time_in": "2026-11-18 17:02:31",
+    "time_out": "2026-11-19 00:50:31",
+    "fee": 80000,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00011",
+    "plate": "51A703436",
+    "vehicle_type": "motorbike",
+    "slot_id": "A17",
+    "time_in": "2026-11-18 17:43:31",
+    "time_out": "2026-11-19 01:18:31",
+    "fee": 20000,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00012",
+    "plate": "92B708848",
+    "vehicle_type": "motorbike",
+    "slot_id": "A08",
+    "time_in": "2026-11-18 20:49:31",
+    "time_out": "2026-11-19 01:30:31",
+    "fee": 15000,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00013",
+    "plate": "60C785333",
+    "vehicle_type": "motorbike",
+    "slot_id": "A02",
+    "time_in": "2026-11-19 13:22:31",
+    "time_out": "2026-11-19 21:20:31",
+    "fee": 20000,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00014",
+    "plate": "43G726337",
+    "vehicle_type": "motorbike",
+    "slot_id": "A16",
+    "time_in": "2026-11-19 16:24:31",
+    "time_out": "2026-11-20 00:36:31",
+    "fee": 20000,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00015",
+    "plate": "60N917592",
+    "vehicle_type": "motorbike",
+    "slot_id": "A11",
+    "time_in": "2026-11-19 18:19:31",
+    "time_out": "2026-11-20 01:42:31",
+    "fee": 20000,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00016",
+    "plate": "92E718268",
+    "vehicle_type": "motorbike",
+    "slot_id": "A01",
+    "time_in": "2026-11-19 18:49:31",
+    "time_out": "2026-11-20 00:50:31",
+    "fee": 20000,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00017",
+    "plate": "52D198292",
+    "vehicle_type": "motorbike",
+    "slot_id": "A14",
+    "time_in": "2026-11-19 19:17:31",
+    "time_out": "2026-11-20 01:01:31",
+    "fee": 18000,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00018",
+    "plate": "29N215538",
+    "vehicle_type": "car",
+    "slot_id": "B09",
+    "time_in": "2026-11-19 19:57:31",
+    "time_out": "2026-11-19 21:03:31",
+    "fee": 20000,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00019",
+    "plate": "43C797084",
+    "vehicle_type": "motorbike",
+    "slot_id": "A07",
+    "time_in": "2026-11-19 21:24:31",
+    "time_out": "2026-11-20 00:39:31",
+    "fee": 12000,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00020",
+    "plate": "59F761064",
+    "vehicle_type": "bicycle",
+    "slot_id": "C07",
+    "time_in": "2026-11-19 22:11:31",
+    "time_out": "2026-11-20 01:02:31",
+    "fee": 2000,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00021",
+    "plate": "61A236826",
+    "vehicle_type": "car",
+    "slot_id": "B09",
+    "time_in": "2026-11-19 23:08:31",
+    "time_out": "2026-11-20 01:18:31",
+    "fee": 30000,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00022",
+    "plate": "29K758416",
+    "vehicle_type": "car",
+    "slot_id": "B04",
+    "time_in": "2026-11-20 01:27:31",
+    "time_out": "2026-11-20 01:47:31",
+    "fee": 10000,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00023",
+    "plate": "29F166821",
+    "vehicle_type": "car",
+    "slot_id": "B01",
+    "time_in": "2026-11-20 12:23:31",
+    "time_out": "2026-11-20 22:10:31",
+    "fee": 80000,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00024",
+    "plate": "61C115936",
+    "vehicle_type": "motorbike",
+    "slot_id": "A20",
+    "time_in": "2026-11-20 14:22:31",
+    "time_out": "2026-11-20 22:39:31",
+    "fee": 20000,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00025",
+    "plate": "59E785347",
+    "vehicle_type": "car",
+    "slot_id": "B09",
+    "time_in": "2026-11-20 17:42:31",
+    "time_out": "2026-11-20 21:20:31",
+    "fee": 40000,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00026",
+    "plate": "29L327456",
+    "vehicle_type": "motorbike",
+    "slot_id": "A15",
+    "time_in": "2026-11-20 17:48:31",
+    "time_out": "2026-11-20 21:50:31",
+    "fee": 15000,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00027",
+    "plate": "61K929908",
+    "vehicle_type": "motorbike",
+    "slot_id": "A10",
+    "time_in": "2026-11-20 21:13:31",
+    "time_out": "2026-11-20 23:27:31",
+    "fee": 9000,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00028",
+    "plate": "61E883139",
+    "vehicle_type": "motorbike",
+    "slot_id": "A16",
+    "time_in": "2026-11-20 21:41:31",
+    "time_out": "2026-11-21 01:15:31",
+    "fee": 12000,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00029",
+    "plate": "60G920890",
+    "vehicle_type": "motorbike",
+    "slot_id": "A20",
+    "time_in": "2026-11-20 23:48:31",
+    "time_out": "2026-11-21 01:58:31",
+    "fee": 9000,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00030",
+    "plate": "61H638162",
+    "vehicle_type": "motorbike",
+    "slot_id": "A09",
+    "time_in": "2026-11-21 00:37:31",
+    "time_out": "2026-11-21 01:31:31",
+    "fee": 3000,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00031",
+    "plate": "92M569116",
+    "vehicle_type": "car",
+    "slot_id": "B03",
+    "time_in": "2026-11-21 19:00:31",
+    "time_out": "2026-11-22 00:28:31",
+    "fee": 60000,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00032",
+    "plate": "61F822258",
+    "vehicle_type": "motorbike",
+    "slot_id": "A20",
+    "time_in": "2026-11-21 20:48:31",
+    "time_out": "2026-11-21 23:32:31",
+    "fee": 9000,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00033",
+    "plate": "51B300565",
+    "vehicle_type": "car",
+    "slot_id": "B10",
+    "time_in": "2026-11-21 22:30:31",
+    "time_out": "2026-11-22 01:05:31",
+    "fee": 30000,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00034",
+    "plate": "60E484919",
+    "vehicle_type": "car",
+    "slot_id": "B10",
+    "time_in": "2026-11-22 13:56:31",
+    "time_out": "2026-11-22 22:53:31",
+    "fee": 80000,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00035",
+    "plate": "51K330966",
+    "vehicle_type": "motorbike",
+    "slot_id": "A20",
+    "time_in": "2026-11-22 15:53:31",
+    "time_out": "2026-11-23 01:03:31",
+    "fee": 20000,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00036",
+    "plate": "92E588525",
+    "vehicle_type": "motorbike",
+    "slot_id": "A15",
+    "time_in": "2026-11-22 16:49:31",
+    "time_out": "2026-11-22 23:15:31",
+    "fee": 20000,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00037",
+    "plate": "59L791135",
+    "vehicle_type": "motorbike",
+    "slot_id": "A12",
+    "time_in": "2026-11-22 17:37:31",
+    "time_out": "2026-11-22 22:45:31",
+    "fee": 18000,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00038",
+    "plate": "30M115630",
+    "vehicle_type": "motorbike",
+    "slot_id": "A12",
+    "time_in": "2026-11-22 18:12:31",
+    "time_out": "2026-11-23 01:19:31",
+    "fee": 20000,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00039",
+    "plate": "50D664663",
+    "vehicle_type": "motorbike",
+    "slot_id": "A12",
+    "time_in": "2026-11-22 18:37:31",
+    "time_out": "2026-11-22 22:53:31",
+    "fee": 15000,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00040",
+    "plate": "43D646479",
+    "vehicle_type": "motorbike",
+    "slot_id": "A06",
+    "time_in": "2026-11-22 19:29:31",
+    "time_out": "2026-11-22 23:32:31",
+    "fee": 15000,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00041",
+    "plate": "43L327834",
+    "vehicle_type": "car",
+    "slot_id": "B06",
+    "time_in": "2026-11-22 20:51:31",
+    "time_out": "2026-11-23 01:50:31",
+    "fee": 50000,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00042",
+    "plate": "92B979210",
+    "vehicle_type": "motorbike",
+    "slot_id": "A05",
+    "time_in": "2026-11-22 22:57:31",
+    "time_out": "2026-11-23 02:06:31",
+    "fee": 12000,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00043",
+    "plate": "60E821154",
+    "vehicle_type": "bicycle",
+    "slot_id": "C06",
+    "time_in": "2026-11-23 00:02:31",
+    "time_out": "2026-11-23 02:38:31",
+    "fee": 2000,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00044",
+    "plate": "92N475911",
+    "vehicle_type": "motorbike",
+    "slot_id": "A20",
+    "time_in": "2026-11-23 20:03:31",
+    "time_out": "2026-11-23 21:25:31",
+    "fee": 6000,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00045",
+    "plate": "61D299402",
+    "vehicle_type": "motorbike",
+    "slot_id": "A20",
+    "time_in": "2026-11-23 20:38:31",
+    "time_out": "2026-11-23 23:14:31",
+    "fee": 9000,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00046",
+    "plate": "30M665950",
+    "vehicle_type": "motorbike",
+    "slot_id": "A01",
+    "time_in": "2026-11-23 23:12:31",
+    "time_out": null,
+    "fee": 0,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00047",
+    "plate": "61C266527",
+    "vehicle_type": "motorbike",
+    "slot_id": "A02",
+    "time_in": "2026-11-23 22:38:31",
+    "time_out": null,
+    "fee": 0,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00048",
+    "plate": "60D357622",
+    "vehicle_type": "motorbike",
+    "slot_id": "A03",
+    "time_in": "2026-11-23 23:22:31",
+    "time_out": null,
+    "fee": 0,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00049",
+    "plate": "61L118494",
+    "vehicle_type": "motorbike",
+    "slot_id": "A04",
+    "time_in": "2026-11-24 02:22:31",
+    "time_out": null,
+    "fee": 0,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00050",
+    "plate": "29A599146",
+    "vehicle_type": "motorbike",
+    "slot_id": "A05",
+    "time_in": "2026-11-24 02:39:31",
+    "time_out": null,
+    "fee": 0,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00051",
+    "plate": "51M860627",
+    "vehicle_type": "motorbike",
+    "slot_id": "A06",
+    "time_in": "2026-11-24 01:33:31",
+    "time_out": null,
+    "fee": 0,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00052",
+    "plate": "43K487836",
+    "vehicle_type": "motorbike",
+    "slot_id": "A07",
+    "time_in": "2026-11-24 00:40:31",
+    "time_out": null,
+    "fee": 0,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00053",
+    "plate": "43M563994",
+    "vehicle_type": "car",
+    "slot_id": "B01",
+    "time_in": "2026-11-24 00:50:31",
+    "time_out": null,
+    "fee": 0,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00054",
+    "plate": "92A488212",
+    "vehicle_type": "car",
+    "slot_id": "B02",
+    "time_in": "2026-11-23 22:44:31",
+    "time_out": null,
+    "fee": 0,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00055",
+    "plate": "30N440485",
+    "vehicle_type": "car",
+    "slot_id": "B03",
+    "time_in": "2026-11-24 00:40:31",
+    "time_out": null,
+    "fee": 0,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00056",
+    "plate": "60F118357",
+    "vehicle_type": "bicycle",
+    "slot_id": "C01",
+    "time_in": "2026-11-23 22:46:31",
+    "time_out": null,
+    "fee": 0,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00057",
+    "plate": "43E645255",
+    "vehicle_type": "bicycle",
+    "slot_id": "C02",
+    "time_in": "2026-11-24 02:03:31",
+    "time_out": null,
+    "fee": 0,
+    "is_monthly": false
+  },
+  {
+    "ticket_id": "T00058",
+    "plate": "30C526240",
+    "vehicle_type": "motorbike",
+    "slot_id": "A08",
+    "time_in": "2026-11-24 01:55:31",
+    "time_out": null,
+    "fee": 0,
+    "is_monthly": true
+  }
+]
