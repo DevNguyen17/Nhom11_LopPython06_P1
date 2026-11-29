@@ -1,6 +1,6 @@
 # Bảng phân công và mức đóng góp (giai đoạn 1: tuần 6-9)
 
-> Điền họ tên, MSSV và chỉnh tỷ lệ đóng góp theo thực tế của nhóm.
+
 
 | Thành viên | Vai trò | Phần việc / file phụ trách | Đóng góp |
 |---|---|---|---|
