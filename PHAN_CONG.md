@@ -9,7 +9,7 @@
 | Phan Công Minh - Giao diện | Tkinter | `ui/styles.py`, `ui/widgets.py`, `ui/slot_canvas.py`, `ui/base_tab.py`, `ui/tab_slots.py`, `ui/tab_history.py`, `ui/tab_passes.py`, `ui/tab_stats.py` | 25% |
 |Nguyễn Ngọc Anh Thy - Mô hình, kiểm thử, tài liệu | OOP, Regex, test, báo cáo | `models/vehicle.py`, `models/slot.py`, `models/ticket.py`, `models/monthly_pass.py`, `services/validators.py`, `services/pass_manager.py`, `tests/`, `docs/` | 25% |
 
-## Câu hỏi giảng viên có thể hỏi (mỗi người cần trả lời được)
+## Câu hỏi giảng viên có thể hỏi (giat thuyết kk)
 
 **TV1**
 - Vì sao cần `AppContext`? Luồng `check_in` -> `check_out` chạy thế nào, ô đỗ và vé đồng bộ ra sao?
