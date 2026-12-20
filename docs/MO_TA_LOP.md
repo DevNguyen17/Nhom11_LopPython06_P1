@@ -24,6 +24,8 @@ classDiagram
     class ParkingManager { +check_in() +check_out() +search() +add_slot() +delete_slot() +summary() }
     class PassManager { +add() +update() +delete() +extend() +search() +expiring() }
     class AccountManager { +register() +login() +change_password() +set_role() +delete() }
+    class WeatherDay { +day +temp_max +temp_min +rain_mm +code +is_rainy +description }
+    class WeatherService { +download() +parse() +fetch_and_save() +load_cached() +advice() }
     class AppContext { +load() +backup_all() +restore_all() }
 
     ParkingManager --> ParkingSlot
@@ -38,6 +40,9 @@ classDiagram
     AppContext o-- ParkingManager
     AppContext o-- PassManager
     AppContext o-- AccountManager
+    AppContext o-- WeatherService
+    WeatherService --> WeatherDay
+    WeatherService --> JsonStorage
 ```
 
 ## 2. Bảng mô tả lớp
@@ -55,10 +60,13 @@ classDiagram
 | `ParkingManager` | services/parking_manager.py | **Lớp quản lý chính** | `slots`, `tickets` | `check_in`, `check_out`, `search`, CRUD ô, thống kê |
 | `PassManager` | services/pass_manager.py | Quản lý vé tháng | `passes` | CRUD, `extend`, `search`, `expiring` |
 | `AccountManager` | services/account_manager.py | Tài khoản, phân quyền | `accounts` | `register`, `login`, `change_password`, `set_role`, `delete` |
+| `WeatherDay` | models/weather.py | Dự báo một ngày (từ API) | `day`, `temp_max`, `temp_min`, `rain_mm`, `code` | `is_rainy`, `is_hot`, `description`, `to_dict`, `from_dict` |
+| `WeatherService` | services/weather_service.py | Gọi API Open-Meteo, làm sạch, lưu JSON | `storage` | `download`, `parse`, `save`, `load_cached`, `fetch_and_save`, `advice` |
 | `AppContext` | services/app_context.py | Gom storage + manager | các manager | `load`, `backup_all`, `restore_all` |
 | `SlotCanvas` | ui/slot_canvas.py | **Custom widget** (kế thừa `tk.Canvas`) | `selected` | `draw`, `redraw` |
 | `DatePicker` | ui/widgets.py | **Custom widget** (kế thừa `ttk.Frame`) | 3 `Combobox` | `get`, `set` |
 | `BarChart` | ui/tab_stats.py | **Custom widget** biểu đồ cột (kế thừa `tk.Canvas`) | `data` | `set_data`, `redraw` |
+| `WeatherTab` | ui/tab_weather.py | Tab Thời tiết, gọi API ở luồng nền | | `start_update`, `refresh` |
 | `LoginWindow`, `MainApp` | ui/ | Cửa sổ đăng nhập / chính | | |
 
 ## 3. Nội dung OOP đã vận dụng

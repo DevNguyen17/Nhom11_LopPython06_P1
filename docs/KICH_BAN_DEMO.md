@@ -7,7 +7,8 @@
    cho xe ra (hộp thoại xác nhận phí), xem sơ đồ đổi màu.
 5. **Tìm kiếm và lịch sử (1 phút):** lọc theo biển số, trạng thái, khoảng ngày; sắp xếp theo cột; xuất CSV.
 6. **Vé tháng (1 phút):** thêm vé, gia hạn, thấy màu cam (sắp hết hạn); xe có vé tháng ra bãi phí 0 đ.
-7. **Phân quyền (1 phút):** đăng xuất, tạo tài khoản thường -> chỉ thấy 5 tab, nút quản trị bị khóa.
+7. **API thời tiết (1 phút):** tab Thời tiết -> Cập nhật từ API -> xem 7 ngày và gợi ý; ngắt mạng -> báo lỗi nhưng vẫn dùng dữ liệu đã lưu.
+7b. **Phân quyền (1 phút):** đăng xuất, tạo tài khoản thường -> chỉ thấy 5 tab, nút quản trị bị khóa.
 8. **Độ ổn định (1 phút):** sửa hỏng `tickets.json` -> mở lại -> ứng dụng đề nghị khôi phục từ sao lưu.
-9. **Kiểm thử (30 giây):** `python -m unittest discover -s tests -v` -> 38/38 đạt; mở `docs/BANG_KIEM_THU.md`.
+9. **Kiểm thử (30 giây):** `python -m unittest discover -s tests -v` -> 49/49 đạt; mở `docs/BANG_KIEM_THU.md`.
 10. **Kế hoạch giai đoạn 2:** Crawl/API, thống kê nâng cao, đóng gói `.exe`, báo cáo Word/PDF.

@@ -2,7 +2,7 @@
 
 Chạy: `python -m unittest discover -s tests -v` (không cần cài thêm thư viện).
 
-Kết quả ghi lại từ lần chạy thực tế: **38/38 test đạt**.
+Kết quả ghi lại từ lần chạy thực tế: **49/49 test đạt**.
 
 | Mã | Chức năng | Đầu vào | Kết quả mong đợi | Kết quả thực tế | Trạng thái |
 |---|---|---|---|---|---|
@@ -44,6 +44,17 @@ Kết quả ghi lại từ lần chạy thực tế: **38/38 test đạt**.
 | TC36 | Phân quyền | Hạ quyền/xóa admin cuối; tự xóa mình; xóa user khác | ValueError / xóa được user khác | Đúng như mong đợi | Đạt |
 | TC37 | Dữ liệu mẫu | Xóa `slots.json` rồi mở lại; sao lưu, ghi đè, khôi phục | Dữ liệu mẫu được tạo lại; khôi phục được | Đúng như mong đợi | Đạt |
 | TC38 | Dữ liệu mẫu | Đối chiếu ô 'có xe' với vé đang mở | Hai tập hợp trùng nhau | Đúng như mong đợi | Đạt |
+| TC39 | API: phân tích phản hồi | Phản hồi hợp lệ 3 ngày | 3 ngày đúng ngày, nhiệt độ, lượng mưa, mô tả | Đúng như mong đợi | Đạt |
+| TC40 | API: làm sạch dữ liệu | Ngày sai (30/02), giá trị null, 99°C, mưa âm | Bỏ 4 ngày lỗi, giữ 1 ngày hợp lệ | Đúng như mong đợi | Đạt |
+| TC41 | API: thiếu dữ liệu | Thiếu trường `precipitation_sum`; thiếu `daily`; toàn giá trị null | WeatherError nêu tên trường thiếu | Đúng như mong đợi | Đạt |
+| TC42 | API: lỗi HTTP | Máy chủ trả mã 500 | WeatherError có mã 500 | Đúng như mong đợi | Đạt |
+| TC43 | API: mất mạng | `URLError` (không kết nối) | Thông báo kết nối, không crash | Đúng như mong đợi | Đạt |
+| TC44 | API: hết thời gian chờ | `TimeoutError` và `URLError(TimeoutError)` | Thông báo hết thời gian chờ | Đúng như mong đợi | Đạt |
+| TC45 | API: dữ liệu sai | HTML thay vì JSON; byte không phải UTF-8 | WeatherError | Đúng như mong đợi | Đạt |
+| TC46 | API: lưu JSON | Gọi API (giả) rồi lưu, đọc lại | `weather.json` có nguồn, thời điểm, 3 ngày; URL đúng tham số, có timeout | Đúng như mong đợi | Đạt |
+| TC47 | API: file cache | Chưa có file; file sai cấu trúc; file sai JSON | `([], None)` / `StorageError` | Đúng như mong đợi | Đạt |
+| TC48 | API: gợi ý vận hành | Mưa 5,0 mm; 36°C; 4,9 mm | Cảnh báo mưa; nắng nóng; thời tiết thuận lợi (kiểm tra biên) | Đúng như mong đợi | Đạt |
+| TC49 | API: mã thời tiết | Mã 0, 95, 12345, None | Trời quang; Dông; Không rõ; Không rõ | Đúng như mong đợi | Đạt |
 
 # BẢNG KIỂM THỬ GIAO DIỆN (làm thủ công - nhóm tự điền)
 
@@ -73,3 +84,6 @@ Phần giao diện cần chạy trực tiếp trên máy có Tkinter. Mỗi ngư
 | UI20 | Menu Tài khoản -> Đổi mật khẩu; Đăng xuất; đăng nhập lại | Đổi được; đăng nhập bằng mật khẩu mới |  |  |
 | UI21 | Bấm nút X của cửa sổ chính | Hộp thoại xác nhận thoát |  |  |
 | UI22 | Xóa thư mục `data/` rồi chạy lại | Dữ liệu mẫu và tài khoản admin được tạo lại |  |  |
+| UI23 | Tab Thời tiết: bấm **Cập nhật từ API** (có Internet) | Có 7 dòng dự báo, gợi ý vận hành, nút tạm khóa khi đang tải, giao diện không đứng |  |  |
+| UI24 | Tắt Internet rồi bấm **Cập nhật từ API** | Hộp cảnh báo không kết nối; vẫn hiển thị dữ liệu đã lưu |  |  |
+| UI25 | `python main.py --fetch-weather` | In bảng dự báo và tạo `data/weather.json` (có Internet) |  |  |
