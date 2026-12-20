@@ -17,6 +17,7 @@ from ui.tab_history import HistoryTab
 from ui.tab_passes import PassesTab
 from ui.tab_slots import SlotsTab
 from ui.tab_stats import StatsTab
+from ui.tab_weather import WeatherTab
 from ui.widgets import report_error
 
 
@@ -36,7 +37,7 @@ class MainApp(tk.Tk):
         self.notebook.grid(row=0, column=0, sticky="nsew", padx=config.PAD, pady=(config.PAD, 0))
         self.tabs = [("Sơ đồ bãi", SlotsTab), ("Xe vào / ra", GateTab),
                      ("Lịch sử lượt gửi", HistoryTab), ("Vé tháng", PassesTab),
-                     ("Thống kê", StatsTab)]
+                     ("Thống kê", StatsTab), ("Thời tiết", WeatherTab)]
         if account.is_admin:                       # phân quyền: chỉ quản trị viên thấy tab này
             self.tabs.append(("Tài khoản", AccountsTab))
         self.tab_widgets = []

@@ -10,7 +10,7 @@ import sys
 
 import config
 
-EXIT_OK, EXIT_BAD_PYTHON, EXIT_NO_TK, EXIT_DATA_ERROR = 0, 1, 2, 3
+EXIT_OK, EXIT_BAD_PYTHON, EXIT_NO_TK, EXIT_DATA_ERROR, EXIT_FETCH_ERROR = 0, 1, 2, 3, 4
 
 
 def parse_args(argv=None):
@@ -18,6 +18,8 @@ def parse_args(argv=None):
     parser.add_argument("--reset-data", action="store_true",
                         help="tạo lại dữ liệu mẫu (bản cũ được sao lưu trước)")
     parser.add_argument("--info", action="store_true", help="in thông tin môi trường rồi thoát")
+    parser.add_argument("--fetch-weather", action="store_true",
+                        help="lấy dự báo thời tiết từ API, lưu data/weather.json rồi thoát (không cần Tkinter)")
     return parser.parse_args(argv)
 
 
@@ -25,6 +27,23 @@ def print_info() -> None:
     print(f"{config.APP_NAME} {config.APP_VERSION}")
     print(f"Python  : {sys.version.split()[0]} ({platform.system()} {platform.release()})")
     print(f"Thư mục dữ liệu: {config.DATA_DIR}")
+
+
+def fetch_weather_cli() -> int:
+    """Chức năng Crawl/API chạy bằng dòng lệnh: dùng để kiểm tra và tạo dữ liệu mẫu."""
+    from services.storage import StorageError
+    from services.app_context import AppContext
+    from services.weather_service import WeatherError
+    try:
+        ctx = AppContext()
+        days, fetched, skipped = ctx.weather.fetch_and_save()
+    except (WeatherError, StorageError) as e:
+        print(f"Lỗi: {e}", file=sys.stderr)
+        return EXIT_FETCH_ERROR
+    print(f"Đã lưu {len(days)} ngày (bỏ {skipped}) vào {config.WEATHER_FILE} lúc {fetched}")
+    for d in days:
+        print(f"  {d.day:%d/%m/%Y}  {d.description:<16} {d.temp_max:>5.1f}°C  mưa {d.rain_mm:>5.1f} mm")
+    return EXIT_OK
 
 
 def main(argv=None) -> int:
@@ -35,6 +54,8 @@ def main(argv=None) -> int:
     if args.info:
         print_info()
         return EXIT_OK
+    if args.fetch_weather:
+        return fetch_weather_cli()
     try:
         import tkinter as tk
         from tkinter import messagebox

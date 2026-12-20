@@ -8,6 +8,7 @@ from services.parking_manager import ParkingManager
 from services.pass_manager import PassManager
 from services.seed_data import build_sample_data
 from services.storage import JsonStorage
+from services.weather_service import WeatherService
 
 
 class AppContext:
@@ -20,6 +21,9 @@ class AppContext:
         self.ticket_storage = JsonStorage(data_dir / "tickets.json", backup_dir=backup_dir)
         self.pass_storage = JsonStorage(data_dir / "passes.json", backup_dir=backup_dir)
         self.account_storage = JsonStorage(data_dir / "accounts.json", backup_dir=backup_dir)
+        self.weather_storage = JsonStorage(data_dir / "weather.json", default_factory=dict,
+                                           backup_dir=backup_dir)
+        self.weather = WeatherService(self.weather_storage)
         self.accounts = self.passes = self.parking = None
         if auto_load:
             self.load()
@@ -33,8 +37,8 @@ class AppContext:
 
     @property
     def storages(self) -> list:
-        return [self.slot_storage, self.ticket_storage,
-                self.pass_storage, self.account_storage]
+        return [self.slot_storage, self.ticket_storage, self.pass_storage,
+                self.account_storage, self.weather_storage]
 
     def ensure_sample_data(self, force: bool = False) -> bool:
         """Tạo dữ liệu mẫu nếu chưa có (hoặc force=True). Trả về True nếu đã tạo."""

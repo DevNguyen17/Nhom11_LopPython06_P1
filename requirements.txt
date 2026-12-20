@@ -1,3 +1,5 @@
-# Dự án chỉ dùng thư viện chuẩn của Python (3.9+).
-# Giai đoạn 2 (crawl/API) sẽ bổ sung:  requests
-# Đóng gói:                            pyinstaller
+# Ứng dụng chỉ dùng thư viện chuẩn của Python (3.9+), không cần cài thêm gói khi chạy.
+# Gọi API thời tiết dùng urllib (có sẵn trong Python).
+#
+# Chỉ cần khi đóng gói thành file .exe:
+#   pyinstaller
